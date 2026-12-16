@@ -17,6 +17,9 @@
 
 软件中的税务界面、数据和政策说明仅用于演示，不构成税务建议。
 
+# 下载
+[Release](https://github.com/CCHuiY/etax-simulator/releases)
+
 # 价格
 | 时长 | （RMB）有微小变化 |
 | --- | --- |
